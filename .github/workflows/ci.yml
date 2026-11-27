@@ -57,6 +57,11 @@ jobs:
           node examples/electron-transport/build.mjs
           node examples/electron-transport/build.mjs --light
 
+      - name: Beta2 hypokalemia
+        run: |
+          node examples/beta2-hypokalemia/build.mjs
+          node examples/beta2-hypokalemia/build.mjs --light
+
       - name: Turning dial
         run: |
           node examples/turning-dial/build.mjs
